@@ -1,0 +1,16 @@
+# IDE
+.idea/
+*.iws
+.vscode/
+
+# Android / Gradle 빌드 결과
+**/release/
+**/build/
+.gradle/
+local.properties
+*.apk
+*.aab
+
+# OS
+.DS_Store
+Thumbs.db

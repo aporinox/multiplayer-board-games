@@ -1,0 +1,376 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:fitsSystemWindows="false"
+    android:clipToPadding="false"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#f4f4f4">
+
+    <LinearLayout
+        android:id="@+id/opponents"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:padding="8dp"
+        android:background="#D1C4E9">
+
+        <!-- 플레이어 1 (Player1) 컨테이너 -->
+        <LinearLayout
+            android:id="@+id/opponent1_container"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_margin="8dp"
+            android:visibility="gone">
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:gravity="center_horizontal">
+
+                <ImageView
+                    android:id="@+id/opponent1_avatar"
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:src="@drawable/player_icon"
+                    android:contentDescription="Player 1"
+                    android:scaleType="fitCenter" />
+
+                <TextView
+                    android:id="@+id/opponent1_name"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Player1"
+                    android:textSize="14sp"
+                    android:layout_marginTop="4dp"
+                    android:textColor="#000000" />
+            </LinearLayout>
+
+            <FrameLayout
+                android:id="@+id/opponent1_cards"
+                android:layout_width="130dp"
+                android:layout_height="83dp"
+                android:layout_marginStart="4dp">
+
+                <!-- 미리 추가된 5개의 카드 ImageView -->
+                <ImageView
+                    android:id="@+id/opponent1_card1"
+                    android:layout_width="62dp"
+                    android:layout_height="83dp"
+                    android:layout_marginStart="0dp"
+                    android:src="@drawable/card_back"
+                    android:contentDescription="Card 1"
+                    android:visibility="gone" />
+
+                <ImageView
+                    android:id="@+id/opponent1_card2"
+                    android:layout_width="62dp"
+                    android:layout_height="83dp"
+                    android:layout_marginStart="15dp"
+                    android:src="@drawable/card_back"
+                    android:contentDescription="Card 2"
+                    android:visibility="gone" />
+
+                <ImageView
+                    android:id="@+id/opponent1_card3"
+                    android:layout_width="62dp"
+                    android:layout_height="83dp"
+                    android:layout_marginStart="30dp"
+                    android:src="@drawable/card_back"
+                    android:contentDescription="Card 3"
+                    android:visibility="gone" />
+
+                <ImageView
+                    android:id="@+id/opponent1_card4"
+                    android:layout_width="62dp"
+                    android:layout_height="83dp"
+                    android:layout_marginStart="45dp"
+                    android:src="@drawable/card_back"
+                    android:contentDescription="Card 4"
+                    android:visibility="gone" />
+
+                <ImageView
+                    android:id="@+id/opponent1_card5"
+                    android:layout_width="62dp"
+                    android:layout_height="83dp"
+                    android:layout_marginStart="60dp"
+                    android:src="@drawable/card_back"
+                    android:contentDescription="Card 5"
+                    android:visibility="gone" />
+            </FrameLayout>
+        </LinearLayout>
+
+        <!-- 플레이어 2 (Player2) 컨테이너 -->
+        <LinearLayout
+            android:id="@+id/opponent2_container"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_margin="8dp"
+            android:visibility="gone">
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:gravity="center_horizontal">
+
+                <ImageView
+                    android:id="@+id/opponent2_avatar"
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:src="@drawable/player_icon"
+                    android:contentDescription="Player 2"
+                    android:scaleType="fitCenter" />
+
+                <TextView
+                    android:id="@+id/opponent2_name"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Player2"
+                    android:textSize="14sp"
+                    android:layout_marginTop="4dp"
+                    android:textColor="#000000" />
+            </LinearLayout>
+
+            <FrameLayout
+                android:id="@+id/opponent2_cards"
+                android:layout_width="130dp"
+                android:layout_height="83dp"
+                android:layout_marginStart="4dp">
+
+                <!-- 미리 추가된 5개의 카드 ImageView -->
+                <ImageView
+                    android:id="@+id/opponent2_card1"
+                    android:layout_width="62dp"
+                    android:layout_height="83dp"
+                    android:layout_marginStart="0dp"
+                    android:src="@drawable/card_back"
+                    android:contentDescription="Card 1"
+                    android:visibility="gone" />
+
+                <ImageView
+                    android:id="@+id/opponent2_card2"
+                    android:layout_width="62dp"
+                    android:layout_height="83dp"
+                    android:layout_marginStart="15dp"
+                    android:src="@drawable/card_back"
+                    android:contentDescription="Card 2"
+                    android:visibility="gone" />
+
+                <ImageView
+                    android:id="@+id/opponent2_card3"
+                    android:layout_width="62dp"
+                    android:layout_height="83dp"
+                    android:layout_marginStart="30dp"
+                    android:src="@drawable/card_back"
+                    android:contentDescription="Card 3"
+                    android:visibility="gone" />
+
+                <ImageView
+                    android:id="@+id/opponent2_card4"
+                    android:layout_width="62dp"
+                    android:layout_height="83dp"
+                    android:layout_marginStart="45dp"
+                    android:src="@drawable/card_back"
+                    android:contentDescription="Card 4"
+                    android:visibility="gone" />
+
+                <ImageView
+                    android:id="@+id/opponent2_card5"
+                    android:layout_width="62dp"
+                    android:layout_height="83dp"
+                    android:layout_marginStart="60dp"
+                    android:src="@drawable/card_back"
+                    android:contentDescription="Card 5"
+                    android:visibility="gone" />
+            </FrameLayout>
+        </LinearLayout>
+
+        <!-- 플레이어 3 (Player3) 컨테이너 -->
+        <LinearLayout
+            android:id="@+id/opponent3_container"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_margin="8dp"
+            android:visibility="gone">
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:gravity="center_horizontal">
+
+                <ImageView
+                    android:id="@+id/opponent3_avatar"
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:src="@drawable/player_icon"
+                    android:contentDescription="Player 3"
+                    android:scaleType="fitCenter" />
+
+                <TextView
+                    android:id="@+id/opponent3_name"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Player3"
+                    android:textSize="14sp"
+                    android:layout_marginTop="4dp"
+                    android:textColor="#000000" />
+            </LinearLayout>
+
+            <FrameLayout
+                android:id="@+id/opponent3_cards"
+                android:layout_width="130dp"
+                android:layout_height="83dp"
+                android:layout_marginStart="4dp">
+
+                <!-- 미리 추가된 5개의 카드 ImageView -->
+                <ImageView
+                    android:id="@+id/opponent3_card1"
+                    android:layout_width="62dp"
+                    android:layout_height="83dp"
+                    android:layout_marginStart="0dp"
+                    android:src="@drawable/card_back"
+                    android:contentDescription="Card 1"
+                    android:visibility="gone" />
+
+                <ImageView
+                    android:id="@+id/opponent3_card2"
+                    android:layout_width="62dp"
+                    android:layout_height="83dp"
+                    android:layout_marginStart="15dp"
+                    android:src="@drawable/card_back"
+                    android:contentDescription="Card 2"
+                    android:visibility="gone" />
+
+                <ImageView
+                    android:id="@+id/opponent3_card3"
+                    android:layout_width="62dp"
+                    android:layout_height="83dp"
+                    android:layout_marginStart="30dp"
+                    android:src="@drawable/card_back"
+                    android:contentDescription="Card 3"
+                    android:visibility="gone" />
+
+                <ImageView
+                    android:id="@+id/opponent3_card4"
+                    android:layout_width="62dp"
+                    android:layout_height="83dp"
+                    android:layout_marginStart="45dp"
+                    android:src="@drawable/card_back"
+                    android:contentDescription="Card 4"
+                    android:visibility="gone" />
+
+                <ImageView
+                    android:id="@+id/opponent3_card5"
+                    android:layout_width="62dp"
+                    android:layout_height="83dp"
+                    android:layout_marginStart="60dp"
+                    android:src="@drawable/card_back"
+                    android:contentDescription="Card 5"
+                    android:visibility="gone" />
+            </FrameLayout>
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <RelativeLayout
+        android:id="@+id/center_cards"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:padding="8dp">
+
+        <LinearLayout
+            android:id="@+id/left_text_container"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_alignParentStart="true"
+            android:layout_centerVertical="true"
+            android:paddingStart="16dp">
+
+            <TextView
+                android:id="@+id/current_turn_text"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Alice's turn"
+                android:textSize="16sp"
+                android:textColor="#000000" />
+
+            <TextView
+                android:id="@+id/damage_text"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Damage: 0"
+                android:textSize="16sp"
+                android:textColor="#000000"
+                android:layout_marginTop="4dp" />
+        </LinearLayout>
+
+        <!-- deck과 used_card를 포함한 뷰를 가운데 정렬 -->
+        <LinearLayout
+            android:id="@+id/deck_layout"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:layout_centerInParent="true">
+
+            <ImageView
+                android:id="@+id/deck"
+                android:layout_width="62dp"
+                android:layout_height="83dp"
+                android:layout_margin="8dp"
+                android:contentDescription="Deck"
+                android:src="@drawable/card_back" />
+
+            <ImageView
+                android:id="@+id/used_card"
+                android:layout_width="62dp"
+                android:layout_height="83dp"
+                android:layout_margin="8dp"
+                android:contentDescription="Used Card"
+                android:src="@drawable/card_empty" />
+        </LinearLayout>
+
+        <!-- END TURN 버튼을 오른쪽 끝에 정렬 -->
+        <Button
+            android:id="@+id/end_turn_button"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="END TURN"
+            android:layout_alignParentEnd="true"
+            android:layout_centerVertical="true"
+            android:layout_marginEnd="16dp"/>
+    </RelativeLayout>
+
+    <HorizontalScrollView
+        android:id="@+id/player_scroll_view"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true"
+        android:scrollbars="horizontal">
+
+        <LinearLayout
+            android:id="@+id/player_hand"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:padding="8dp"
+            android:background="#FFCDD2">
+        </LinearLayout>
+    </HorizontalScrollView>
+</LinearLayout>
